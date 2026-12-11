@@ -1,0 +1,11 @@
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/bin/Debug/net8.0/SaFit.Domain.deps.json
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/bin/Debug/net8.0/SaFit.Domain.dll
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/bin/Debug/net8.0/SaFit.Domain.pdb
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/SaFit.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/SaFit.Domain.AssemblyInfoInputs.cache
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/SaFit.Domain.AssemblyInfo.cs
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/SaFit.Domain.csproj.CoreCompileInputs.cache
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/SaFit.Domain.dll
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/refint/SaFit.Domain.dll
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/SaFit.Domain.pdb
+/Users/matthew/claude/personal/safit-backend/SaFit.Domain/obj/Debug/net8.0/ref/SaFit.Domain.dll
